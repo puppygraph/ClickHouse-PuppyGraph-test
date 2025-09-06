@@ -1,0 +1,589 @@
+{
+    "name": "neo4j_202x",
+    "run_time": "2025-08-09T03:55:22 UTC",
+    "command_line": "../auto_benchmark.py benchmark -n neo4j_202x -c task_config.yaml -o neo4j_202x.json -r -t 3600000 -e localhost:17687 -y cypher -u neo4j -p password",
+    "args": "Namespace(config='task_config.yaml', endpoint='localhost:17687', input='/home/ubuntu/benchmark/test_202x', limit=9223372036854775807, name='neo4j_202x', output='neo4j_202x.json', password='password', result=True, timeout=3600000, username='neo4j', repeat=1, server_type='cypher', tasks=[], func=<function do_benchmark at 0x7492d3d19120>)",
+    "results": {
+        "q0": [
+            {
+                "item": 0,
+                "time_use": [
+                    0.01543313699949067
+                ],
+                "binding": {
+                    "_x": 1
+                },
+                "result": [
+                    [
+                        "[1]"
+                    ]
+                ]
+            },
+            {
+                "item": 1,
+                "time_use": [
+                    0.0042667090019676834
+                ],
+                "binding": {
+                    "_x": 2
+                },
+                "result": [
+                    [
+                        "[2]"
+                    ]
+                ]
+            },
+            {
+                "item": 2,
+                "time_use": [
+                    0.003440070002397988
+                ],
+                "binding": {
+                    "_x": 3
+                },
+                "result": [
+                    [
+                        "[3]"
+                    ]
+                ]
+            }
+        ],
+        "q1": [
+            {
+                "item": 0,
+                "time_use": [
+                    40.720780183997704
+                ],
+                "binding": {
+                    "_year": 2020
+                },
+                "result": [
+                    [
+                        "[1, 33953]",
+                        "[2, 31221]",
+                        "[3, 37830]",
+                        "[4, 6668]",
+                        "[5, 544]",
+                        "[6, 2658]",
+                        "[7, 6502]",
+                        "[8, 7080]",
+                        "[9, 5892]",
+                        "[10, 6920]",
+                        "[11, 8547]",
+                        "[12, 8599]"
+                    ]
+                ]
+            },
+            {
+                "item": 1,
+                "time_use": [
+                    51.55149223100307
+                ],
+                "binding": {
+                    "_year": 2021
+                },
+                "result": [
+                    [
+                        "[1, 7725]",
+                        "[2, 6862]",
+                        "[3, 10894]",
+                        "[4, 12072]",
+                        "[5, 15381]",
+                        "[6, 17602]",
+                        "[7, 20603]",
+                        "[8, 21711]",
+                        "[9, 21996]",
+                        "[10, 25611]",
+                        "[11, 32312]",
+                        "[12, 32213]"
+                    ]
+                ]
+            },
+            {
+                "item": 2,
+                "time_use": [
+                    14.074711875997309
+                ],
+                "binding": {
+                    "_year": 2022
+                },
+                "result": [
+                    [
+                        "[1, 30850]",
+                        "[2, 27802]",
+                        "[3, 32543]"
+                    ]
+                ]
+            }
+        ],
+        "q2": [
+            {
+                "item": 0,
+                "time_use": [
+                    42.13008147799701
+                ],
+                "binding": {
+                    "_year": 2020
+                },
+                "result": [
+                    [
+                        "[1, 1076]",
+                        "[2, 1022]",
+                        "[3, 9663]",
+                        "[4, 4734]",
+                        "[5, 48]",
+                        "[6, 9]",
+                        "[7, 196]",
+                        "[8, 234]",
+                        "[9, 87]",
+                        "[10, 57]",
+                        "[11, 149]",
+                        "[12, 326]"
+                    ]
+                ]
+            },
+            {
+                "item": 1,
+                "time_use": [
+                    54.03906370099867
+                ],
+                "binding": {
+                    "_year": 2021
+                },
+                "result": [
+                    [
+                        "[1, 230]",
+                        "[2, 669]",
+                        "[3, 505]",
+                        "[4, 483]",
+                        "[5, 288]",
+                        "[6, 668]",
+                        "[7, 914]",
+                        "[8, 1202]",
+                        "[9, 1103]",
+                        "[10, 791]",
+                        "[11, 668]",
+                        "[12, 1124]"
+                    ]
+                ]
+            },
+            {
+                "item": 2,
+                "time_use": [
+                    14.835586531000445
+                ],
+                "binding": {
+                    "_year": 2022
+                },
+                "result": [
+                    [
+                        "[1, 3743]",
+                        "[2, 2268]",
+                        "[3, 2473]"
+                    ]
+                ]
+            }
+        ],
+        "q3": [
+            {
+                "item": 0,
+                "time_use": [
+                    348.99960978500167
+                ],
+                "binding": {
+                    "_date": "2020-03-12"
+                },
+                "result": [
+                    [
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:20' labels=frozenset({'Airport'}) properties={'airportId': '10397'}>, 555]",
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:7' labels=frozenset({'Airport'}) properties={'airportId': '13930'}>, 482]",
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:28' labels=frozenset({'Airport'}) properties={'airportId': '11292'}>, 477]",
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:15' labels=frozenset({'Airport'}) properties={'airportId': '11298'}>, 423]",
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:3' labels=frozenset({'Airport'}) properties={'airportId': '12892'}>, 392]",
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:44' labels=frozenset({'Airport'}) properties={'airportId': '14107'}>, 344]",
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:93' labels=frozenset({'Airport'}) properties={'airportId': '11057'}>, 325]",
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:37' labels=frozenset({'Airport'}) properties={'airportId': '12889'}>, 325]",
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:1' labels=frozenset({'Airport'}) properties={'airportId': '12266'}>, 301]",
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:5' labels=frozenset({'Airport'}) properties={'airportId': '13204'}>, 298]"
+                    ]
+                ]
+            },
+            {
+                "item": 1,
+                "time_use": [
+                    347.3111236849945
+                ],
+                "binding": {
+                    "_date": "2020-08-15"
+                },
+                "result": [
+                    [
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:28' labels=frozenset({'Airport'}) properties={'airportId': '11292'}>, 385]",
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:20' labels=frozenset({'Airport'}) properties={'airportId': '10397'}>, 349]",
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:15' labels=frozenset({'Airport'}) properties={'airportId': '11298'}>, 335]",
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:7' labels=frozenset({'Airport'}) properties={'airportId': '13930'}>, 283]",
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:93' labels=frozenset({'Airport'}) properties={'airportId': '11057'}>, 256]",
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:37' labels=frozenset({'Airport'}) properties={'airportId': '12889'}>, 187]",
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:44' labels=frozenset({'Airport'}) properties={'airportId': '14107'}>, 184]",
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:3' labels=frozenset({'Airport'}) properties={'airportId': '12892'}>, 175]",
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:10' labels=frozenset({'Airport'}) properties={'airportId': '14747'}>, 157]",
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:40' labels=frozenset({'Airport'}) properties={'airportId': '13487'}>, 153]"
+                    ]
+                ]
+            },
+            {
+                "item": 2,
+                "time_use": [
+                    342.5249530010042
+                ],
+                "binding": {
+                    "_date": "2020-10-07"
+                },
+                "result": [
+                    [
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:28' labels=frozenset({'Airport'}) properties={'airportId': '11292'}>, 352]",
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:20' labels=frozenset({'Airport'}) properties={'airportId': '10397'}>, 319]",
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:15' labels=frozenset({'Airport'}) properties={'airportId': '11298'}>, 317]",
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:93' labels=frozenset({'Airport'}) properties={'airportId': '11057'}>, 233]",
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:44' labels=frozenset({'Airport'}) properties={'airportId': '14107'}>, 167]",
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:7' labels=frozenset({'Airport'}) properties={'airportId': '13930'}>, 157]",
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:37' labels=frozenset({'Airport'}) properties={'airportId': '12889'}>, 155]",
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:10' labels=frozenset({'Airport'}) properties={'airportId': '14747'}>, 153]",
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:3' labels=frozenset({'Airport'}) properties={'airportId': '12892'}>, 147]",
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:40' labels=frozenset({'Airport'}) properties={'airportId': '13487'}>, 144]"
+                    ]
+                ]
+            },
+            {
+                "item": 3,
+                "time_use": [
+                    345.7503549510002
+                ],
+                "binding": {
+                    "_date": "2020-11-29"
+                },
+                "result": [
+                    [
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:20' labels=frozenset({'Airport'}) properties={'airportId': '10397'}>, 447]",
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:28' labels=frozenset({'Airport'}) properties={'airportId': '11292'}>, 443]",
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:15' labels=frozenset({'Airport'}) properties={'airportId': '11298'}>, 387]",
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:7' labels=frozenset({'Airport'}) properties={'airportId': '13930'}>, 317]",
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:44' labels=frozenset({'Airport'}) properties={'airportId': '14107'}>, 271]",
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:93' labels=frozenset({'Airport'}) properties={'airportId': '11057'}>, 269]",
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:37' labels=frozenset({'Airport'}) properties={'airportId': '12889'}>, 232]",
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:5' labels=frozenset({'Airport'}) properties={'airportId': '13204'}>, 226]",
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:3' labels=frozenset({'Airport'}) properties={'airportId': '12892'}>, 219]",
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:29' labels=frozenset({'Airport'}) properties={'airportId': '11433'}>, 191]"
+                    ]
+                ]
+            },
+            {
+                "item": 4,
+                "time_use": [
+                    345.57687481299945
+                ],
+                "binding": {
+                    "_date": "2021-02-18"
+                },
+                "result": [
+                    [
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:20' labels=frozenset({'Airport'}) properties={'airportId': '10397'}>, 365]",
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:28' labels=frozenset({'Airport'}) properties={'airportId': '11292'}>, 348]",
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:7' labels=frozenset({'Airport'}) properties={'airportId': '13930'}>, 251]",
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:15' labels=frozenset({'Airport'}) properties={'airportId': '11298'}>, 249]",
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:93' labels=frozenset({'Airport'}) properties={'airportId': '11057'}>, 233]",
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:44' labels=frozenset({'Airport'}) properties={'airportId': '14107'}>, 209]",
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:10' labels=frozenset({'Airport'}) properties={'airportId': '14747'}>, 203]",
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:3' labels=frozenset({'Airport'}) properties={'airportId': '12892'}>, 179]",
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:37' labels=frozenset({'Airport'}) properties={'airportId': '12889'}>, 168]",
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:5' labels=frozenset({'Airport'}) properties={'airportId': '13204'}>, 157]"
+                    ]
+                ]
+            },
+            {
+                "item": 5,
+                "time_use": [
+                    344.740891346999
+                ],
+                "binding": {
+                    "_date": "2021-06-20"
+                },
+                "result": [
+                    [
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:28' labels=frozenset({'Airport'}) properties={'airportId': '11292'}>, 502]",
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:20' labels=frozenset({'Airport'}) properties={'airportId': '10397'}>, 481]",
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:7' labels=frozenset({'Airport'}) properties={'airportId': '13930'}>, 447]",
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:15' labels=frozenset({'Airport'}) properties={'airportId': '11298'}>, 398]",
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:3' labels=frozenset({'Airport'}) properties={'airportId': '12892'}>, 313]",
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:10' labels=frozenset({'Airport'}) properties={'airportId': '14747'}>, 293]",
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:44' labels=frozenset({'Airport'}) properties={'airportId': '14107'}>, 291]",
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:37' labels=frozenset({'Airport'}) properties={'airportId': '12889'}>, 287]",
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:93' labels=frozenset({'Airport'}) properties={'airportId': '11057'}>, 283]",
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:5' labels=frozenset({'Airport'}) properties={'airportId': '13204'}>, 257]"
+                    ]
+                ]
+            },
+            {
+                "item": 6,
+                "time_use": [
+                    344.21974534400215
+                ],
+                "binding": {
+                    "_date": "2021-07-07"
+                },
+                "result": [
+                    [
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:28' labels=frozenset({'Airport'}) properties={'airportId': '11292'}>, 506]",
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:20' labels=frozenset({'Airport'}) properties={'airportId': '10397'}>, 450]",
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:7' labels=frozenset({'Airport'}) properties={'airportId': '13930'}>, 444]",
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:15' labels=frozenset({'Airport'}) properties={'airportId': '11298'}>, 393]",
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:3' labels=frozenset({'Airport'}) properties={'airportId': '12892'}>, 314]",
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:44' labels=frozenset({'Airport'}) properties={'airportId': '14107'}>, 294]",
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:93' labels=frozenset({'Airport'}) properties={'airportId': '11057'}>, 285]",
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:10' labels=frozenset({'Airport'}) properties={'airportId': '14747'}>, 275]",
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:37' labels=frozenset({'Airport'}) properties={'airportId': '12889'}>, 266]",
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:1' labels=frozenset({'Airport'}) properties={'airportId': '12266'}>, 243]"
+                    ]
+                ]
+            },
+            {
+                "item": 7,
+                "time_use": [
+                    344.19574563900096
+                ],
+                "binding": {
+                    "_date": "2021-12-21"
+                },
+                "result": [
+                    [
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:28' labels=frozenset({'Airport'}) properties={'airportId': '11292'}>, 484]",
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:20' labels=frozenset({'Airport'}) properties={'airportId': '10397'}>, 445]",
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:7' labels=frozenset({'Airport'}) properties={'airportId': '13930'}>, 427]",
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:15' labels=frozenset({'Airport'}) properties={'airportId': '11298'}>, 386]",
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:3' labels=frozenset({'Airport'}) properties={'airportId': '12892'}>, 334]",
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:44' labels=frozenset({'Airport'}) properties={'airportId': '14107'}>, 287]",
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:37' labels=frozenset({'Airport'}) properties={'airportId': '12889'}>, 283]",
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:4' labels=frozenset({'Airport'}) properties={'airportId': '12953'}>, 282]",
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:93' labels=frozenset({'Airport'}) properties={'airportId': '11057'}>, 269]",
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:5' labels=frozenset({'Airport'}) properties={'airportId': '13204'}>, 259]"
+                    ]
+                ]
+            },
+            {
+                "item": 8,
+                "time_use": [
+                    342.45763995499874
+                ],
+                "binding": {
+                    "_date": "2022-02-01"
+                },
+                "result": [
+                    [
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:28' labels=frozenset({'Airport'}) properties={'airportId': '11292'}>, 417]",
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:20' labels=frozenset({'Airport'}) properties={'airportId': '10397'}>, 406]",
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:7' labels=frozenset({'Airport'}) properties={'airportId': '13930'}>, 379]",
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:15' labels=frozenset({'Airport'}) properties={'airportId': '11298'}>, 335]",
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:4' labels=frozenset({'Airport'}) properties={'airportId': '12953'}>, 284]",
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:44' labels=frozenset({'Airport'}) properties={'airportId': '14107'}>, 266]",
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:3' labels=frozenset({'Airport'}) properties={'airportId': '12892'}>, 265]",
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:37' labels=frozenset({'Airport'}) properties={'airportId': '12889'}>, 259]",
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:93' labels=frozenset({'Airport'}) properties={'airportId': '11057'}>, 254]",
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:27' labels=frozenset({'Airport'}) properties={'airportId': '11278'}>, 225]"
+                    ]
+                ]
+            },
+            {
+                "item": 9,
+                "time_use": [
+                    343.48253052799555
+                ],
+                "binding": {
+                    "_date": "2022-03-29"
+                },
+                "result": [
+                    [
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:28' labels=frozenset({'Airport'}) properties={'airportId': '11292'}>, 422]",
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:20' labels=frozenset({'Airport'}) properties={'airportId': '10397'}>, 419]",
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:7' labels=frozenset({'Airport'}) properties={'airportId': '13930'}>, 397]",
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:15' labels=frozenset({'Airport'}) properties={'airportId': '11298'}>, 363]",
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:44' labels=frozenset({'Airport'}) properties={'airportId': '14107'}>, 296]",
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:4' labels=frozenset({'Airport'}) properties={'airportId': '12953'}>, 288]",
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:3' labels=frozenset({'Airport'}) properties={'airportId': '12892'}>, 279]",
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:37' labels=frozenset({'Airport'}) properties={'airportId': '12889'}>, 275]",
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:10' labels=frozenset({'Airport'}) properties={'airportId': '14747'}>, 251]",
+                        "[<Node element_id='4:7eb7ea57-5da2-409a-9410-dbea0b06e959:93' labels=frozenset({'Airport'}) properties={'airportId': '11057'}>, 250]"
+                    ]
+                ]
+            }
+        ],
+        "q4": [
+            {
+                "item": 0,
+                "time_use": [
+                    515.4572389059977
+                ],
+                "binding": {
+                    "_date": "2020-03-12"
+                },
+                "result": [
+                    [
+                        "[4022]"
+                    ]
+                ]
+            },
+            {
+                "item": 1,
+                "time_use": [
+                    521.7775329939977
+                ],
+                "binding": {
+                    "_date": "2020-08-15"
+                },
+                "result": [
+                    [
+                        "[2425]"
+                    ]
+                ]
+            },
+            {
+                "item": 2,
+                "time_use": [
+                    514.6291494229954
+                ],
+                "binding": {
+                    "_date": "2020-10-07"
+                },
+                "result": [
+                    [
+                        "[1941]"
+                    ]
+                ]
+            },
+            {
+                "item": 3,
+                "time_use": [
+                    515.5961703779976
+                ],
+                "binding": {
+                    "_date": "2020-11-29"
+                },
+                "result": [
+                    [
+                        "[3013]"
+                    ]
+                ]
+            },
+            {
+                "item": 4,
+                "time_use": [
+                    514.6858943010011
+                ],
+                "binding": {
+                    "_date": "2021-02-18"
+                },
+                "result": [
+                    [
+                        "[2267]"
+                    ]
+                ]
+            },
+            {
+                "item": 5,
+                "time_use": [
+                    519.4740819360013
+                ],
+                "binding": {
+                    "_date": "2021-06-20"
+                },
+                "result": [
+                    [
+                        "[3514]"
+                    ]
+                ]
+            },
+            {
+                "item": 6,
+                "time_use": [
+                    516.1590188400005
+                ],
+                "binding": {
+                    "_date": "2021-07-07"
+                },
+                "result": [
+                    [
+                        "[3379]"
+                    ]
+                ]
+            },
+            {
+                "item": 7,
+                "time_use": [
+                    519.3740387979997
+                ],
+                "binding": {
+                    "_date": "2021-12-21"
+                },
+                "result": [
+                    [
+                        "[3540]"
+                    ]
+                ]
+            },
+            {
+                "item": 8,
+                "time_use": [
+                    519.4207344039969
+                ],
+                "binding": {
+                    "_date": "2022-02-01"
+                },
+                "result": [
+                    [
+                        "[3151]"
+                    ]
+                ]
+            },
+            {
+                "item": 9,
+                "time_use": [
+                    513.2776450919919
+                ],
+                "binding": {
+                    "_date": "2022-03-29"
+                },
+                "result": [
+                    [
+                        "[3363]"
+                    ]
+                ]
+            }
+        ]
+    },
+    "summary": {
+        "q0": {
+            "mean": 0.007713305334618781,
+            "std": 0.005469167133995902,
+            "valid_results": 3
+        },
+        "q1": {
+            "mean": 35.44899476366603,
+            "std": 15.747403120998555,
+            "valid_results": 3
+        },
+        "q2": {
+            "mean": 37.001577236665376,
+            "std": 16.410450377115602,
+            "valid_results": 3
+        },
+        "q3": {
+            "mean": 344.9259469047996,
+            "std": 1.9594406129422415,
+            "valid_results": 10
+        },
+        "q4": {
+            "mean": 516.985150507198,
+            "std": 2.651975783214647,
+            "valid_results": 10
+        }
+    }
+}

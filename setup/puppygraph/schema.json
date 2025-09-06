@@ -1,0 +1,665 @@
+{
+  "catalogs": [
+    {
+      "name": "test_202x",
+      "type": "clickhouse",
+      "jdbc": {
+        "username": "username",
+        "password": "password",
+        "jdbcUri": "jdbc:ch://172.17.0.3:8123",
+        "driverClass": "com.clickhouse.jdbc.ClickHouseDriver",
+        "enableMetaCache": "true",
+        "metaCacheExpireSec": "600"
+      }
+    }
+  ],
+  "graph": {
+    "vertices": [
+      {
+        "label": "airport",
+        "manyToOne": {
+          "sources": [
+            {
+              "source": {
+                "catalog": "test_202x",
+                "schema": "default",
+                "table": "ontime_202x"
+              },
+              "id": {
+                "fields": [
+                  {
+                    "type": "INT",
+                    "field": "OriginAirportID",
+                    "alias": "puppy_id0"
+                  }
+                ]
+              }
+            },
+            {
+              "source": {
+                "catalog": "test_202x",
+                "schema": "default",
+                "table": "ontime_202x"
+              },
+              "id": {
+                "fields": [
+                  {
+                    "type": "INT",
+                    "field": "DestAirportID",
+                    "alias": "puppy_id0"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "edges": [
+      {
+        "label": "flight",
+        "fromVertex": "airport",
+        "toVertex": "airport",
+        "tableSource": {
+          "catalog": "test_202x",
+          "schema": "default",
+          "table": "ontime_202x"
+        },
+        "id": {
+          "fields": [
+            {
+              "type": "DATE",
+              "field": "FlightDate",
+              "alias": "puppy_id_FlightDate"
+            },
+            {
+              "type": "INT",
+              "field": "OriginAirportID",
+              "alias": "puppy_id_OriginAirportID"
+            },
+            {
+              "type": "INT",
+              "field": "DestAirportID",
+              "alias": "puppy_id_DestAirportID"
+            },
+            {
+              "type": "STRING",
+              "field": "IATA_CODE_Reporting_Airline",
+              "alias": "puppy_id_IATA_CODE_Reporting_Airline"
+            },
+            {
+              "type": "STRING",
+              "field": "Flight_Number_Reporting_Airline",
+              "alias": "puppy_id_Flight_Number_Reporting_Airline"
+            }
+          ]
+        },
+        "fromId": {
+          "fields": [
+            {
+              "type": "INT",
+              "field": "OriginAirportID",
+              "alias": "puppy_from_OriginAirportID"
+            }
+          ]
+        },
+        "toId": {
+          "fields": [
+            {
+              "type": "INT",
+              "field": "DestAirportID",
+              "alias": "puppy_to_DestAirportID"
+            }
+          ]
+        },
+        "attributes": [
+          {
+            "type": "SHORT",
+            "field": "Year",
+            "alias": "Year"
+          },
+          {
+            "type": "BYTE",
+            "field": "Quarter",
+            "alias": "Quarter"
+          },
+          {
+            "type": "BYTE",
+            "field": "Month",
+            "alias": "Month"
+          },
+          {
+            "type": "BYTE",
+            "field": "DayofMonth",
+            "alias": "DayofMonth"
+          },
+          {
+            "type": "BYTE",
+            "field": "DayOfWeek",
+            "alias": "DayOfWeek"
+          },
+          {
+            "type": "DATE",
+            "field": "FlightDate",
+            "alias": "FlightDate"
+          },
+          {
+            "type": "STRING",
+            "field": "Reporting_Airline",
+            "alias": "Reporting_Airline"
+          },
+          {
+            "type": "INT",
+            "field": "DOT_ID_Reporting_Airline",
+            "alias": "DOT_ID_Reporting_Airline"
+          },
+          {
+            "type": "STRING",
+            "field": "IATA_CODE_Reporting_Airline",
+            "alias": "IATA_CODE_Reporting_Airline"
+          },
+          {
+            "type": "STRING",
+            "field": "Tail_Number",
+            "alias": "Tail_Number"
+          },
+          {
+            "type": "STRING",
+            "field": "Flight_Number_Reporting_Airline",
+            "alias": "Flight_Number_Reporting_Airline"
+          },
+          {
+            "type": "INT",
+            "field": "OriginAirportID",
+            "alias": "OriginAirportID"
+          },
+          {
+            "type": "INT",
+            "field": "OriginAirportSeqID",
+            "alias": "OriginAirportSeqID"
+          },
+          {
+            "type": "INT",
+            "field": "OriginCityMarketID",
+            "alias": "OriginCityMarketID"
+          },
+          {
+            "type": "STRING",
+            "field": "Origin",
+            "alias": "Origin"
+          },
+          {
+            "type": "STRING",
+            "field": "OriginCityName",
+            "alias": "OriginCityName"
+          },
+          {
+            "type": "STRING",
+            "field": "OriginState",
+            "alias": "OriginState"
+          },
+          {
+            "type": "STRING",
+            "field": "OriginStateFips",
+            "alias": "OriginStateFips"
+          },
+          {
+            "type": "STRING",
+            "field": "OriginStateName",
+            "alias": "OriginStateName"
+          },
+          {
+            "type": "INT",
+            "field": "OriginWac",
+            "alias": "OriginWac"
+          },
+          {
+            "type": "INT",
+            "field": "DestAirportID",
+            "alias": "DestAirportID"
+          },
+          {
+            "type": "INT",
+            "field": "DestAirportSeqID",
+            "alias": "DestAirportSeqID"
+          },
+          {
+            "type": "INT",
+            "field": "DestCityMarketID",
+            "alias": "DestCityMarketID"
+          },
+          {
+            "type": "STRING",
+            "field": "Dest",
+            "alias": "Dest"
+          },
+          {
+            "type": "STRING",
+            "field": "DestCityName",
+            "alias": "DestCityName"
+          },
+          {
+            "type": "STRING",
+            "field": "DestState",
+            "alias": "DestState"
+          },
+          {
+            "type": "STRING",
+            "field": "DestStateFips",
+            "alias": "DestStateFips"
+          },
+          {
+            "type": "STRING",
+            "field": "DestStateName",
+            "alias": "DestStateName"
+          },
+          {
+            "type": "INT",
+            "field": "DestWac",
+            "alias": "DestWac"
+          },
+          {
+            "type": "INT",
+            "field": "CRSDepTime",
+            "alias": "CRSDepTime"
+          },
+          {
+            "type": "INT",
+            "field": "DepTime",
+            "alias": "DepTime"
+          },
+          {
+            "type": "INT",
+            "field": "DepDelay",
+            "alias": "DepDelay"
+          },
+          {
+            "type": "INT",
+            "field": "DepDelayMinutes",
+            "alias": "DepDelayMinutes"
+          },
+          {
+            "type": "INT",
+            "field": "DepDel15",
+            "alias": "DepDel15"
+          },
+          {
+            "type": "STRING",
+            "field": "DepartureDelayGroups",
+            "alias": "DepartureDelayGroups"
+          },
+          {
+            "type": "STRING",
+            "field": "DepTimeBlk",
+            "alias": "DepTimeBlk"
+          },
+          {
+            "type": "INT",
+            "field": "TaxiOut",
+            "alias": "TaxiOut"
+          },
+          {
+            "type": "STRING",
+            "field": "WheelsOff",
+            "alias": "WheelsOff"
+          },
+          {
+            "type": "STRING",
+            "field": "WheelsOn",
+            "alias": "WheelsOn"
+          },
+          {
+            "type": "INT",
+            "field": "TaxiIn",
+            "alias": "TaxiIn"
+          },
+          {
+            "type": "INT",
+            "field": "CRSArrTime",
+            "alias": "CRSArrTime"
+          },
+          {
+            "type": "INT",
+            "field": "ArrTime",
+            "alias": "ArrTime"
+          },
+          {
+            "type": "INT",
+            "field": "ArrDelay",
+            "alias": "ArrDelay"
+          },
+          {
+            "type": "INT",
+            "field": "ArrDelayMinutes",
+            "alias": "ArrDelayMinutes"
+          },
+          {
+            "type": "INT",
+            "field": "ArrDel15",
+            "alias": "ArrDel15"
+          },
+          {
+            "type": "STRING",
+            "field": "ArrivalDelayGroups",
+            "alias": "ArrivalDelayGroups"
+          },
+          {
+            "type": "STRING",
+            "field": "ArrTimeBlk",
+            "alias": "ArrTimeBlk"
+          },
+          {
+            "type": "BYTE",
+            "field": "Cancelled",
+            "alias": "Cancelled"
+          },
+          {
+            "type": "STRING",
+            "field": "CancellationCode",
+            "alias": "CancellationCode"
+          },
+          {
+            "type": "BYTE",
+            "field": "Diverted",
+            "alias": "Diverted"
+          },
+          {
+            "type": "INT",
+            "field": "CRSElapsedTime",
+            "alias": "CRSElapsedTime"
+          },
+          {
+            "type": "INT",
+            "field": "ActualElapsedTime",
+            "alias": "ActualElapsedTime"
+          },
+          {
+            "type": "INT",
+            "field": "AirTime",
+            "alias": "AirTime"
+          },
+          {
+            "type": "INT",
+            "field": "Flights",
+            "alias": "Flights"
+          },
+          {
+            "type": "INT",
+            "field": "Distance",
+            "alias": "Distance"
+          },
+          {
+            "type": "BYTE",
+            "field": "DistanceGroup",
+            "alias": "DistanceGroup"
+          },
+          {
+            "type": "INT",
+            "field": "CarrierDelay",
+            "alias": "CarrierDelay"
+          },
+          {
+            "type": "INT",
+            "field": "WeatherDelay",
+            "alias": "WeatherDelay"
+          },
+          {
+            "type": "INT",
+            "field": "NASDelay",
+            "alias": "NASDelay"
+          },
+          {
+            "type": "INT",
+            "field": "SecurityDelay",
+            "alias": "SecurityDelay"
+          },
+          {
+            "type": "INT",
+            "field": "LateAircraftDelay",
+            "alias": "LateAircraftDelay"
+          },
+          {
+            "type": "SHORT",
+            "field": "FirstDepTime",
+            "alias": "FirstDepTime"
+          },
+          {
+            "type": "SHORT",
+            "field": "TotalAddGTime",
+            "alias": "TotalAddGTime"
+          },
+          {
+            "type": "SHORT",
+            "field": "LongestAddGTime",
+            "alias": "LongestAddGTime"
+          },
+          {
+            "type": "BYTE",
+            "field": "DivAirportLandings",
+            "alias": "DivAirportLandings"
+          },
+          {
+            "type": "BYTE",
+            "field": "DivReachedDest",
+            "alias": "DivReachedDest"
+          },
+          {
+            "type": "SHORT",
+            "field": "DivActualElapsedTime",
+            "alias": "DivActualElapsedTime"
+          },
+          {
+            "type": "SHORT",
+            "field": "DivArrDelay",
+            "alias": "DivArrDelay"
+          },
+          {
+            "type": "SHORT",
+            "field": "DivDistance",
+            "alias": "DivDistance"
+          },
+          {
+            "type": "STRING",
+            "field": "Div1Airport",
+            "alias": "Div1Airport"
+          },
+          {
+            "type": "INT",
+            "field": "Div1AirportID",
+            "alias": "Div1AirportID"
+          },
+          {
+            "type": "INT",
+            "field": "Div1AirportSeqID",
+            "alias": "Div1AirportSeqID"
+          },
+          {
+            "type": "SHORT",
+            "field": "Div1WheelsOn",
+            "alias": "Div1WheelsOn"
+          },
+          {
+            "type": "SHORT",
+            "field": "Div1TotalGTime",
+            "alias": "Div1TotalGTime"
+          },
+          {
+            "type": "SHORT",
+            "field": "Div1LongestGTime",
+            "alias": "Div1LongestGTime"
+          },
+          {
+            "type": "SHORT",
+            "field": "Div1WheelsOff",
+            "alias": "Div1WheelsOff"
+          },
+          {
+            "type": "STRING",
+            "field": "Div1TailNum",
+            "alias": "Div1TailNum"
+          },
+          {
+            "type": "STRING",
+            "field": "Div2Airport",
+            "alias": "Div2Airport"
+          },
+          {
+            "type": "INT",
+            "field": "Div2AirportID",
+            "alias": "Div2AirportID"
+          },
+          {
+            "type": "INT",
+            "field": "Div2AirportSeqID",
+            "alias": "Div2AirportSeqID"
+          },
+          {
+            "type": "SHORT",
+            "field": "Div2WheelsOn",
+            "alias": "Div2WheelsOn"
+          },
+          {
+            "type": "SHORT",
+            "field": "Div2TotalGTime",
+            "alias": "Div2TotalGTime"
+          },
+          {
+            "type": "SHORT",
+            "field": "Div2LongestGTime",
+            "alias": "Div2LongestGTime"
+          },
+          {
+            "type": "SHORT",
+            "field": "Div2WheelsOff",
+            "alias": "Div2WheelsOff"
+          },
+          {
+            "type": "STRING",
+            "field": "Div2TailNum",
+            "alias": "Div2TailNum"
+          },
+          {
+            "type": "STRING",
+            "field": "Div3Airport",
+            "alias": "Div3Airport"
+          },
+          {
+            "type": "INT",
+            "field": "Div3AirportID",
+            "alias": "Div3AirportID"
+          },
+          {
+            "type": "INT",
+            "field": "Div3AirportSeqID",
+            "alias": "Div3AirportSeqID"
+          },
+          {
+            "type": "SHORT",
+            "field": "Div3WheelsOn",
+            "alias": "Div3WheelsOn"
+          },
+          {
+            "type": "SHORT",
+            "field": "Div3TotalGTime",
+            "alias": "Div3TotalGTime"
+          },
+          {
+            "type": "SHORT",
+            "field": "Div3LongestGTime",
+            "alias": "Div3LongestGTime"
+          },
+          {
+            "type": "SHORT",
+            "field": "Div3WheelsOff",
+            "alias": "Div3WheelsOff"
+          },
+          {
+            "type": "STRING",
+            "field": "Div3TailNum",
+            "alias": "Div3TailNum"
+          },
+          {
+            "type": "STRING",
+            "field": "Div4Airport",
+            "alias": "Div4Airport"
+          },
+          {
+            "type": "INT",
+            "field": "Div4AirportID",
+            "alias": "Div4AirportID"
+          },
+          {
+            "type": "INT",
+            "field": "Div4AirportSeqID",
+            "alias": "Div4AirportSeqID"
+          },
+          {
+            "type": "SHORT",
+            "field": "Div4WheelsOn",
+            "alias": "Div4WheelsOn"
+          },
+          {
+            "type": "SHORT",
+            "field": "Div4TotalGTime",
+            "alias": "Div4TotalGTime"
+          },
+          {
+            "type": "SHORT",
+            "field": "Div4LongestGTime",
+            "alias": "Div4LongestGTime"
+          },
+          {
+            "type": "SHORT",
+            "field": "Div4WheelsOff",
+            "alias": "Div4WheelsOff"
+          },
+          {
+            "type": "STRING",
+            "field": "Div4TailNum",
+            "alias": "Div4TailNum"
+          },
+          {
+            "type": "STRING",
+            "field": "Div5Airport",
+            "alias": "Div5Airport"
+          },
+          {
+            "type": "INT",
+            "field": "Div5AirportID",
+            "alias": "Div5AirportID"
+          },
+          {
+            "type": "INT",
+            "field": "Div5AirportSeqID",
+            "alias": "Div5AirportSeqID"
+          },
+          {
+            "type": "SHORT",
+            "field": "Div5WheelsOn",
+            "alias": "Div5WheelsOn"
+          },
+          {
+            "type": "SHORT",
+            "field": "Div5TotalGTime",
+            "alias": "Div5TotalGTime"
+          },
+          {
+            "type": "SHORT",
+            "field": "Div5LongestGTime",
+            "alias": "Div5LongestGTime"
+          },
+          {
+            "type": "SHORT",
+            "field": "Div5WheelsOff",
+            "alias": "Div5WheelsOff"
+          },
+          {
+            "type": "STRING",
+            "field": "Div5TailNum",
+            "alias": "Div5TailNum"
+          }
+        ]
+      }
+    ]
+  }
+}

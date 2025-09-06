@@ -1,0 +1,76 @@
+source: g
+tasks:
+  - name: q0
+    query: >
+      RETURN {_x};
+    binding_keys:
+      - _x
+    params:
+      - 1
+      - 2
+      - 3
+
+  - name: q1
+    query: >
+      MATCH p = (a)-[r1]->(b)-[r2]->(c)
+      WHERE (r1.FlightDate = r2.FlightDate)
+          AND (r1.CRSArrTime + 100 <= r2.CRSDepTime)
+          AND (id(a) = "airport[12892]")
+          AND (id(c) = "airport[12953]")
+          AND (r1.Year = {_year})
+      WITH r1.Month as month, count(p) as path_count
+      RETURN month, path_count
+      ORDER BY month;
+    binding_keys:
+      - _year
+    param_file: param_q1.csv
+
+  - name: q2
+    query: >
+      MATCH p = (a)-[r1]->(b)-[r2]->(c)
+      WHERE (r1.FlightDate = r2.FlightDate)
+          AND (r1.CRSArrTime + 100 <= r2.CRSDepTime)
+          AND (r1.ArrTime >= r2.DepTime)
+          AND (id(a) = "airport[12892]")
+          AND (id(c) = "airport[12953]")
+          AND (r1.Year = {_year})
+      WITH r1.Month as month, count(p) as path_count
+      RETURN month, path_count
+      ORDER BY month;
+    binding_keys:
+      - _year
+    param_file: param_q2.csv
+
+  - name: q3
+    query: >
+      MATCH ()-[r1]->(n)-[r2]->()
+      WHERE (r1.FlightDate = date("{_date}"))
+          AND (r1.FlightDate = r2.FlightDate)
+          AND (r1.Tail_Number = r2.Tail_Number)
+          AND (r1.Tail_Number IS NOT NULL)
+          AND (r1.Tail_Number <> "")
+          AND (r1.CRSArrTime < r2.CRSDepTime)
+      WITH n, count(DISTINCT r1.Tail_Number) AS cnt
+      RETURN n, cnt
+      ORDER BY cnt DESC
+      LIMIT 10;
+    binding_keys:
+      - _date
+    param_file: param_q3.csv
+
+  - name: q4
+    query: >
+      MATCH ()-[r1]->()-[r2]->()-[r3]->()
+      WHERE (r1.FlightDate = date("{_date}"))
+          AND (r1.FlightDate = r2.FlightDate)
+          AND (r1.FlightDate = r3.FlightDate)
+          AND (r1.Tail_Number = r2.Tail_Number)
+          AND (r1.Tail_Number = r3.Tail_Number)
+          AND (r1.Tail_Number IS NOT NULL)
+          AND (r1.Tail_Number <> "")
+          AND (r1.CRSArrTime < r2.CRSDepTime)
+          AND (r2.CRSArrTime < r3.CRSDepTime)
+      RETURN count(DISTINCT r1.Tail_Number) AS cnt;
+    binding_keys:
+      - _date
+    param_file: param_q4.csv
